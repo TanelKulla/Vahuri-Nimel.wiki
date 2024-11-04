@@ -9,6 +9,6 @@ Rühmas töötamise kokkulepped:
 - on paindlik ja valmis oma plaane muutma.
 
 Koosolekute plaan:
-21.10.24 - üldine plaan
-04.11.24 - sisu valmis, vahearuanne, tegeleme kujunduse plaaniga
-25.11.24 - HTML valmis, vormistame kujunduse
+- 21.10.24 - üldine plaan
+- 04.11.24 - sisu valmis, vahearuanne, tegeleme kujunduse plaaniga
+- 25.11.24 - HTML valmis, vormistame kujunduse
