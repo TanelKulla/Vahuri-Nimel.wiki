@@ -1,14 +1,9 @@
-Asi läheb hästi!
+Meie veebileht, Enesearmastuse Kahur, üritab aidata inimeste vaimuelu paranemisele kaasa, pakkudes mediteerimise võimalust ja tutvustusi erinevate vaimse tervise veebilehtede kohta.
 
-Rühmas töötamise kokkulepped:
-- osaleb aktiivselt rühma aruteludes,
-- teeb oma osa tööst,	 	 
-- on kursis tehtud tööde ja tähtaegadega,
-- aitab vajadusel teisi,
-- tunnustab teiste tööd ja pakutud ideid,
-- on paindlik ja valmis oma plaane muutma.
+Tiimiliikmed on Rene Dapon, Tanel Kulla, Kristjan Sild.
 
-Koosolekute plaan:
-- 21.10.24 - üldine plaan
-- 04.11.24 - sisu valmis, vahearuanne, tegeleme kujunduse plaaniga
-- 25.11.24 - HTML valmis, vormistame kujunduse
+Tiimissisene tööjaotus:
+Rene - tutvustuste vaheleht
+Tanel - pealeht
+Kristjan - mediteerimise seanss ja vaheleht
+Kõik koos käperdasime CSS'i.
